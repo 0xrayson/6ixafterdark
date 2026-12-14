@@ -19,7 +19,7 @@ export function Contact() {
           as="a"
           ref={btnRef}
           className="btn-red"
-          href="https://www.instagram.com/6ix.afterdark_"
+          href="https://www.instagram.com/6ix_afterdark"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -27,12 +27,12 @@ export function Contact() {
         </Reveal>
         <Reveal className="contact-meta">
           <a
-            href="https://www.instagram.com/6ix.afterdark_"
+            href="https://www.instagram.com/6ix_afterdark"
             target="_blank"
             rel="noopener noreferrer"
             style={{ transitionDelay: '0s' }}
           >
-            Instagram: @6ix.afterdark_
+            Instagram: @6ix_afterdark
           </a>
           <a href="mailto:temitopesonaike06@gmail.com" style={{ transitionDelay: '0.08s' }}>
             Email: temitopesonaike06@gmail.com

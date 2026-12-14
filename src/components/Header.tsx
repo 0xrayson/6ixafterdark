@@ -36,7 +36,7 @@ export function Header() {
         <a
           ref={ctaRef}
           className="nav-cta"
-          href="https://www.instagram.com/6ix.afterdark_"
+          href="https://www.instagram.com/6ix_afterdark"
           target="_blank"
           rel="noopener noreferrer"
         >
